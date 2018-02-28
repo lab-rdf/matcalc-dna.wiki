@@ -16,3 +16,44 @@ encode \
 3. **`--genome-dir`** specifies a directory that must contain gzipped fasta files (e.g. **`chr1.fa.gz`**), such as those obtainable from the **UCSC** where each file contains one chromosome. The chromosomes will be named by their fasta heading.
 4. Once run, **`<genome>.zip`** will be created containing all of the chromosomes found in the **`genome-dir`**.
 
+## Generating DNA sequences for an existing set of locations
+
+```
+java -Xmx1G -jar edu.columbia.rdf.matcalc.toolbox.dna.app.jar \
+seq \
+--genome=hg19 \
+--file=Peaks_CB4_BCL6_RK040_vs_Input_RK063_p12.bed \
+--genome-dir=/path/to/genome/zip/files/ \
+--zip-dir=/path/to/encoded/zip/ \
+--length=10000 \
+--n=10000 \
+> seq.fasta
+```
+1. **`seq`** tells the application to run the sequence tool.
+2. **`--genome`** specifies the name of the genome.
+2. **`--file`** - a BED file listing locations of interest.
+3. **`--genome-dir`** - a directory that must contain gzipped tables listing chromosome sizes.
+4. **`--zip-dir`** - a directory that must contain the encoded genome in a zip file (the output of **`encode`**).
+4. **`--length`** - the length of the sequence to be created.
+4. **`--n`** - the number of sequences to generate.
+5. Once run, **`seq.fasta`** will be created containing **`n`** random sequences each of length **`length`**.
+
+## Generating random DNA sequences
+
+```
+java -Xmx1G -jar edu.columbia.rdf.matcalc.toolbox.dna.app.jar \
+random \
+--genome=hg19 \
+--genome-dir=/path/to/genome/zip/files/ \
+--zip-dir=/path/to/encoded/zip/ \
+--length=10000 \
+--n=10000 \
+> seq.fasta
+```
+1. **`random`** tells the application to run the random tool.
+2. **`--genome`** - the name of the genome.
+3. **`--genome-dir`** - a directory that must contain gzipped tables listing chromosome sizes.
+4. **`--zip-dir`** - a directory that must contain the encoded genome in a zip file (the output of **`encode`**).
+4. **`--length`** - the length of the sequence to be created.
+4. **`--n`** - the number of sequences to generate.
+5. Once run, **`seq.fasta`** will be created containing **`n`** random sequences each of length **`length`**.
