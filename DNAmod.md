@@ -1,7 +1,9 @@
 DNAmod is a tool for retrieving DNA sequences for genomic coordinates.
 
-# Application
+# Graphical User Interface
 DNAmod has a graphical user interface to make retrieving DNA sequences straightforward and quick.
+
+
 
 1. Start the application by running either **`dna.bat`** on Windows, **`dna.command`** on a Mac, or **`dna.sh`** on Linux.
 2. To create random DNA sequences, chose the Random DNA button and specify the length and quantity of sequences desired.
