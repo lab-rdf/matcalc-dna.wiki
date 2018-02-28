@@ -9,5 +9,7 @@ DNAmod uses genomes encoded in a 2bit/1bit format. You can download pre-encoded,
 java -Xmx1G -jar edu.columbia.rdf.matcalc.toolbox.dna.app.jar \
 encode \
 --genome=hg19 \
---genome-dir=/ifs/scratch/cancer/Lab_RDF/abh2138/references/ucsc/assembly/hg19/test/
+--genome-dir=/path/to/genome/directory/
 ```
+1. **`encode`** tells
+
