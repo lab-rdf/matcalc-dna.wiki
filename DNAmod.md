@@ -49,6 +49,7 @@ DNAmod has a graphical user interface to make retrieving DNA sequences straightf
 The output will consist of:
 
 `<genome name>.chrs.gz` - contains the chromosome sizes.
+
 `<genome name>.dna.zip` - contains the encoded DNA for every chromosome.
 
 
