@@ -1,5 +1,16 @@
 DNAmod is a tool for retrieving DNA sequences for genomic coordinates.
 
+# Genome Locations
+
+Genome files must be located in either of the following locations:
+
+`<home directory>/app_home/res/genomes/<genome name>`
+`res/genomes/<genome name>`
+
+where `<home directory>' is the path to the user's home directory. 
+
+`<home directory>/app_home/res/genomes/<genome name>` allows data to be shared between apps, otherwise each app must have a local copy of each data set. In the case of genomes, this is around 700 MB per genome so it may be beneficial to use the shared directory.
+
 # Graphical User Interface
 DNAmod has a graphical user interface to make retrieving DNA sequences straightforward and quick.
 
@@ -8,6 +19,23 @@ DNAmod has a graphical user interface to make retrieving DNA sequences straightf
 1. Start the application by running either **`dna.bat`** on Windows, **`dna.command`** on a Mac, or **`dna.sh`** on Linux.
 2. To create random DNA sequences, chose the Random DNA button and specify the length and quantity of sequences desired.
 3. To create DNA sequences for a known list of coordinates, load an appropriate BED file and use the **Sequences** button to obtain sequences.
+
+## Extracting DNA
+
+1. Choose **File** -> **Open** to open a Text or Excel file containing genomic coordinates.
+2. Make sure to turn **Header text columns** off when importing from a text/Excel file.
+3. Genomic coordinates should be of the form `chr1:1-100` and in a column called **DNA Location**.
+4. Choose **Extract DNA**.
+5. Select the genome you want to use and whether you want to extend the coordinates. By default, UPPERCASE sequences will be output, but you can choose lowercase and whether to indicate 'N's and poor quality bases.
+6. Choose OK to generate sequences.
+
+## Generating random DNA
+
+1. Choose **Random DNA**.
+2. Choose a genome.
+3. Choose the length and the number of sequences you want to generate.
+4. Select the genome you want to use and whether you want to extend the coordinates. By default, UPPERCASE sequences will be output, but you can choose lowercase and whether to indicate 'N's and poor quality bases.
+5. Choose OK to generate sequences.
 
 ## Encoding a genome
 
@@ -20,8 +48,8 @@ DNAmod has a graphical user interface to make retrieving DNA sequences straightf
 
 The output will consist of:
 
-* `<genome name>.chrs.gz` - contains the chromosome sizes.
-* `<genome name>.dna.zip` - contains the encoded DNA for every chromosome.
+`<genome name>.chrs.gz` - contains the chromosome sizes.
+`<genome name>.dna.zip` - contains the encoded DNA for every chromosome.
 
 
 # Command line
