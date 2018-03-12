@@ -29,6 +29,13 @@ DNAmod has a graphical user interface to make retrieving DNA sequences straightf
 5. Select the genome you want to use and whether you want to extend the coordinates. By default, UPPERCASE sequences will be output, but you can choose lowercase and whether to indicate 'N's and poor quality bases.
 6. Choose OK to generate sequences.
 
+## Reverse Complement DNA
+
+1. Choose **File** -> **Open** to open a Text, Excel or FASTA file containing genomic coordinates.
+2. Text/Excel files must contain the columns **DNA Location** and **DNA sequence**. Make sure to turn **Header text columns** off when importing from a text/Excel file.
+3. Choose **Reverse Complement**.
+4. A new table containing the reverse complemented sequences will be generated.
+
 ## Generating random DNA
 
 1. Choose **Random DNA**.
