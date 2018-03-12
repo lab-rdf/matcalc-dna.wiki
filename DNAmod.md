@@ -76,7 +76,7 @@ encode \
 1. **`encode`** tells the application to run the encoding tool.
 2. **`--genome`** specifies the name of the genome.
 3. **`--genome-dir`** specifies a directory that must contain gzipped fasta files (e.g. **`chr1.fa.gz`**), such as those obtainable from the **UCSC** where each file contains one chromosome. The chromosomes will be named by their fasta heading.
-4. Once run, **`<genome>.zip`** will be created containing all of the chromosomes found in the **`genome-dir`**.
+4. Once run, `<genome>.chrs.gz` and `<genome>.dna.zip` will be created containing all of the chromosome information found in the *`genome-dir` directory.
 
 ## Generating DNA sequences for an existing set of locations
 
