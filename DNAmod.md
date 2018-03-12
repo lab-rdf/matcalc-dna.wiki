@@ -9,6 +9,20 @@ DNAmod has a graphical user interface to make retrieving DNA sequences straightf
 2. To create random DNA sequences, chose the Random DNA button and specify the length and quantity of sequences desired.
 3. To create DNA sequences for a known list of coordinates, load an appropriate BED file and use the **Sequences** button to obtain sequences.
 
+## Encoding a genome
+
+1. Assemble gzipped FASTA files for each chromosome in your genome in a common directory.
+2. Click **DNA** -> **Encode DNA**.
+3. Choose a name for your genome, e.g. **grch38**.
+4. Select the directory containing all of your gzipped FASTA files.
+5. Choose **OK**.
+6. Encoding the genome can take several minutes. Once complete the genome files will be located in the `res/genomes/<genome name>` directory where the application is running. 
+
+The output will consist of:
+
+* `<genome name>.chrs.gz` - contains the chromosome sizes.
+* `<genome name>.dna.zip` - contains the encoded DNA for every chromosome.
+
 
 # Command line
 
